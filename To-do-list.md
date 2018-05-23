@@ -1,0 +1,6 @@
+- [ ] Make the boxes of all projects the same size
+- [ ] Change the names of the models that we have for all work so that we don't have to restructure each time we add new projects.
+- [ ] Change the names of all the all the images in the project so that we don't have to restructure all the time
+- [ ] Update resume and use the updated one here.
+- [ ] Insert video of the demo for the tweet visualization thing.
+- [ ] Insert image of the projects that we have done in the modal.
