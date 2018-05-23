@@ -4,3 +4,4 @@
 - [ ] Update resume and use the updated one here.
 - [ ] Insert video of the demo for the tweet visualization thing.
 - [ ] Insert image of the projects that we have done in the modal.
+- [ ] Make the projects a carousel of 3 projects at a time. 
